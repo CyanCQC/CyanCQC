@@ -1,35 +1,41 @@
-Hi there 👋
+# 👋 Hi, I'm Yunxi Wang!
+
+*Sólo viviendo absurdamente se podría romper alguna vez este absurdo infinito. ——Julio Cortázar, Rayuela*
+
+[![Homepage](https://img.shields.io/badge/Personal_Homepage-2457A6?style=flat-square&logo=googlechrome&logoColor=white)](https://cyancqc.github.io) [![E-mail](https://img.shields.io/badge/Mail-2457A6?style=flat-square&logo=maildotru&logoColor=white)](https://cyancqc.github.io)
 
 ## 🐕 About Me
-- 📕 Student in UESTC
-- 🧠 Majoring in Artificial Intelligence
-- 🔬 Currently working on computer vision (specifically scene recognition) and LLM
-- 🟢 Currently a green hand in contributions...
-- 🏓 Table tennis enthusiast (Highest all-time score on ChinaTT: **1681**)
 
-## 📄 Representative Work
+I'm a Ph.D. student at **Shanghai Innovation Institute (SII) & Shanghai Jiao Tong University (SJTU)**, working at the intersection of multimodal intelligence and image forensics.
 
-### Topology-Aware Vision Transformers for Enhanced Scene Recognition (AAAI 2026, **Oral**)
+My research focuses on developing intelligent agent systems and understanding the authenticity of visual content.
+
+- 🌱 Always learning, exploring, and building in the open.
+- 🏓 Beyond research, I'm a passionate table tennis player — peak ChinaTT rating: **1681**.
+## 📄 Selected Publications
+
+![AAAI 2026](https://img.shields.io/badge/AAAI-2026-2457A6?style=flat-square) ![Oral](https://img.shields.io/badge/Oral-C64040?style=flat-square)
+
+**Topology-Aware Vision Transformers for Enhanced Scene Recognition**
+
 **Yunxi Wang**, Shuaiyu Liu, Qiling Li, Yazhou Ren\*, Xiaorong Pu
 
-### Fusion of granular-ball visual spatial representations for enhanced facial expression recognition (IJCAI 2025)
+---
+
+![IJCAI 2025](https://img.shields.io/badge/IJCAI-2025-2457A6?style=flat-square)
+
+**Fusion of granular-ball visual spatial representations for enhanced facial expression recognition**
+
 Shuaiyu Liu, Qiyao Shen, **Yunxi Wang**, Yazhou Ren\*, Guoyin Wang
 
-## 📫 Contact Me
-📧 Reach me at [cyanwang234@gmail.com](mail.google.com)
+---
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CyanCQC&theme=github)
-<!--
-**CyanCQC/CyanCQC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![ICLR 2026](https://img.shields.io/badge/ICLR-2026-2457A6?style=flat-square)
 
-Here are some ideas to get you started:
+**VL-ReasonHijack: A Cross-Modal Collaborative Adversarial Attack Method for Vision-Language Model Reasoning**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Enping Hu, Pei Ke, Tao Wen, **Yunxi Wang**, Haipeng Li, Shan Zhao, Bing Su, Xuyang Shao, Xiao Zhang, Xiurui Xie, Ke Qin
+
+## 📊 GitHub Activity
+
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CyanCQC&theme=github&hide_border=true&area=true&line=2457A6&point=2457A6&custom_title=Contribution%20Activity)
