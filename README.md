@@ -30,7 +30,7 @@ Shuaiyu Liu, Qiyao Shen, **Yunxi Wang**, Yazhou Ren\*, Guoyin Wang
 
 ---
 
-![ICLR 2026](https://img.shields.io/badge/ICLR-2026-2457A6?style=flat-square)
+![ICLR 2027](https://img.shields.io/badge/ICLR-2026-2457A6?style=flat-square)
 
 **VL-ReasonHijack: A Cross-Modal Collaborative Adversarial Attack Method for Vision-Language Model Reasoning**
 
